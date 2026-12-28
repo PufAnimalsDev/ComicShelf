@@ -8,7 +8,7 @@ window.ComicShelfCatalog = {
   'dc-pl': {
     id: 'dc-pl',
     name: 'DC PL',
-    description: '81 tomów · Egmont + wydania specjalne',
+    description: '201 tomów · 3 serie wydawnicze',
     dataKey: 'DC_COMIC_CATALOG',
   },
 };

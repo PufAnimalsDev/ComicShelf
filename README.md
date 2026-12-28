@@ -89,7 +89,7 @@ ComicShelf/
 ├── data/
 │   ├── initial-state.json  # default state shipped with the app
 │   ├── marvel-pl.js    # embedded catalog (627 comics)
-│   └── dc-pl.js        # embedded catalog (81 comics)
+│   └── dc-pl.js        # embedded catalog (201 comics)
 ├── scripts/
 │   ├── set-password.js
 │   └── update-initial-state.js
